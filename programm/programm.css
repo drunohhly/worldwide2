@@ -1,0 +1,77 @@
+body {
+    background-color: #c7cea4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style the topnav */
+ul.topnavs {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    background-color: #333333;
+    padding: 0;
+}
+
+/* Style links in topnav */
+ul.topnavs li a {
+    display: block;
+    color: #f1f1f1;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+/* Change color on hover */
+ul.topnav li a:hover {
+    background-color: #dddddd;
+    color: black;
+}
+
+li a.active {
+    background-color: lightblue;
+    color: black;
+}
+
+li a:hover:not(.active) {
+    background-color: #555;
+    color: white;
+}
+
+/* Style links in topnav */
+ul.topnavs li a {
+    display: block;
+    color: #f1f1f1;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+/* Change color on hover */
+ul.topnavs li a:hover {
+    background-color: #dddddd;
+    color: black;
+}
+
+.main {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;  
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+  padding-left: 85px;
+
+}
+
+.card {
+  width: calc(33.333% - 16px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  padding: 10px;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}

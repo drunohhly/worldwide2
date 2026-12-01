@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1",
+    "title": "Фото 1",
+    "vendor_code": "111",
+    "description": "Кул Шариф",
+    "img": "../kazan/photos/one.JPG"
+  },
+  {
+    "id": "2",
+    "title": "Фото 2",
+    "vendor_code": "222",
+    "description": "Запретили общаться с татарскими мальчиками, засмотрелась на уфимского",
+    "img": "../kazan/photos/two.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Фото 3",
+    "vendor_code": "333",
+    "description": "Опаа",
+    "img": "../kazan/photos/three.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Фото 4",
+    "vendor_code": "444",
+    "description": "",
+    "img": "../kazan/photos/four.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Фото 5",
+    "vendor_code": "555",
+    "description": "Описание 5",
+    "img": "../kazan/photos/five.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Фото 6",
+    "vendor_code": "4446e",
+    "description": "Описание 6",
+    "img": "../kazan/photos/six.jpg"
+  },
+
+  {
+    "id": "7",
+    "title": "Фото 7",
+    "vendor_code": "4446e",
+    "description": "Описание 7",
+    "img": "../kazan/photos/seven.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Фото 8",
+    "vendor_code": "4446e",
+    "description": "Описание 8",
+    "img": "../kazan/photos/eight.jpg"
+  }
+]

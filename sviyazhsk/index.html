@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Свияжск</title>
+    <link href="06.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <ul class="topnav">
+      <li><a href="../index.html">Главная</a></li>
+      <li><a href="../murom/index.html">Муром</a></li>
+      <li><a class="active" href="#">Свияжск</a></li>
+      <li><a href="../programm/index.html">Образовательная программа</a></li>
+    </ul>
+
+    <!-- header -->
+    <div id="header" align="center" class="header">
+      <img src="./sv/img.png" height="200" />
+    </div>
+
+    <main class="container">
+      <!-- nav bar -->
+      <ul class="topnavs">
+        <li><a href="#header">Home</a></li>
+        <li><a href="#">Vlog</a></li>
+        <li><a href="#visited_places">Visited places</a></li>
+        <li><a href="#photos">Фотокарточки</a></li>
+        <li><a href="#forms">Forms</a></li>
+      </ul>
+
+      <!-- left_column -->
+      <div class="main">
+        <h1 align="center" id="vlog">Vlog</h1>
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          class="video"
+          style="width: 100%; max-width: 865px; height: auto"
+        >
+          <source src="./sv/kaza_n.mp4" type="video/mp4" />
+          Ваш браузер не поддерживает HTML5 видео.
+        </video>
+        <p class="pad_left"><a href="#header">Home</a></p>
+        <h2 id="photos">Оценка фотокарточек</h2>
+
+        <div class="photos">
+          <form
+            action="https://www.google.com"
+            id="UserEnter1"
+            name="UserEnter1"
+            target="_blank"
+          >
+            <input name="q" type="hidden" value="search" />
+
+            <ul class="gallery" id="node_for_insert">
+              <!-- начало генерируемого фрагмента кода -->
+            </ul>
+
+            <!-- Кнопка отправки формы (type="submit" в нижнем регистре — стандартная запись) -->
+            <input type="submit" value="Оценить" />
+          </form>
+        </div>
+      </div>
+
+      <!-- right_column -->
+      <div class="side">
+        <h1 align="center" id="visited_places">Visited places</h1>
+        <ul>
+          <li>
+            Казань
+            <ol style="list-style-type: lower-roman">
+              <li>Кремль</li>
+              <li>Мечеть Кул Шариф</li>
+              <li>Спасо-Преображенский собор</li>
+              <li>Черное озеро</li>
+              <li>Голубые озера</li>
+            </ol>
+          </li>
+          <li>
+            Свияжск
+            <ol style="list-style-type: lower-roman">
+              <li>Кремль</li>
+              <li>Богородице-Успенский Свияжский мужской монастырь</li>
+              <li>Собор во имя иконы Божией Матери Всех Скорбящих Радость</li>
+              <li>Церковь в честь святителя Николая Чудотворца</li>
+              <li>Собор в честь праздника Успения Пресвятой Богородицы</li>
+            </ol>
+          </li>
+        </ul>
+        <p class="pad_left"><a href="#header">Home</a></p>
+
+        <img
+          src="../kazan/photos/nine.jpg"
+          style="height: 350px; width: 450px; padding-top: 35px"
+        />
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div id="forms" class="contain">
+        <h1>Tell us about you</h1>
+        <form
+          action="https://www.bing.com/search?"
+          id="UserEnter"
+          name="UserEnter"
+          target="_blank"
+        >
+          <p>Для поисковика:<input type="hidden" name="q" value="search" /></p>
+          <div class="row">
+            <div class="col-25">
+              <label for="fname">Имя</label>
+            </div>
+            <div class="col-75">
+              <input
+                type="text"
+                id="fname"
+                name="firstname"
+                value="Ваше Имя.."
+              />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-25">
+              <label for="sname">Фамилия</label>
+            </div>
+            <div class="col-75">
+              <input
+                type="text"
+                id="sname"
+                name="secondname"
+                value="Ваша фамилия.."
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-25">
+              <label for="group">Группа</label>
+            </div>
+            <div class="col-75">
+              <input type="number" id="group" name="group" value="252525" />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-25">
+              <label for="phone">Номер телефона</label>
+            </div>
+            <div class="col-75">
+              <input type="text" id="phone" name="phone" value="+7" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-25">
+              <label for="email">Почта</label>
+            </div>
+            <div class="col-75">
+              <input type="text" id="email" name="email" value="Ваша почта.." />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-25">
+              <label for="date">Дата</label>
+            </div>
+            <div class="col-75">
+              <input type="date" id="date" name="date" value="2026-10-13" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-25">
+              <p>
+                Тип записи в файл:<select name="010_mode" class="col-75">
+                  <option value="a">a - дозаписать в файл</option>
+                  <option value="w">w - очисить файл и записать в файл</option>
+                </select>
+              </p>
+            </div>
+          </div>
+
+          <input type="hidden" name="function" value="page" />
+          <input type="hidden" name="page_id" value="3" />
+
+          <p>
+            <input type="Reset" name="Reset" value="Обновить" />
+            <input type="Submit" name="submit" value="Отправить" />
+          </p>
+        </form>
+      </div>
+
+      <div id="form2" class="contains">
+        <h1>Оставте заявку на подбор тура</h1>
+        <form
+          action="https://www.bing.com/search?"
+          id="UserEnter1"
+          name="UserEnter"
+          target="_blank"
+        >
+          <p>Для поисковика:<input type="hidden" name="q" value="search" /></p>
+          <div class="row">
+            <div class="col-25">
+              <label for="name1">Имя</label>
+            </div>
+            <div class="col-75">
+              <input
+                type="text"
+                id="name1"
+                name="firstname"
+                value="Ваше Имя.."
+              />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-25">
+              <label for="phone1">Номер телефона</label>
+            </div>
+            <div class="col-75">
+              <input type="text" id="phone1" name="phone" value="+7" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-25">
+              <label for="email1">Почта</label>
+            </div>
+            <div class="col-75">
+              <input
+                type="text"
+                id="email1"
+                name="email"
+                value="Ваша почта.."
+              />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-25">
+              <label for="date1">Дата</label>
+            </div>
+            <div class="col-75">
+              <input type="date" id="date1" name="date" value="2026-10-13" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-25">
+              <label for="num_of_people">Количество людей</label>
+            </div>
+            <div class="col-75">
+              <input type="number" id="num_of_people" name="date" value="2" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <p>
+                Условия:
+                <input type="Radio" name="place" value="all-inclusive" />Все
+                включено
+                <input
+                  type="Radio"
+                  name="place"
+                  value="another-option"
+                  checked
+                />Другой вариант
+              </p>
+            </div>
+          </div>
+
+          <p>
+            Рассматриваемые варианты:
+            <input type="Checkbox" name="experience" checked />Европа
+            <input type="Checkbox" name="experience" checked />Азия
+            <input type="Checkbox" name="experience" checked />Америка
+          </p>
+
+          <p>
+            Пароль:
+            <input type="Password" name="password" size="9" value="123" />
+          </p>
+
+          <input type="hidden" name="function" value="page" />
+          <input type="hidden" name="page_id" value="3" />
+
+          <p>
+            <input type="Reset" name="Reset" value="Обновить" />
+            <input type="Submit" name="submit" value="Отправить" />
+          </p>
+        </form>
+      </div>
+    </footer>
+
+    <script src="../kazan/photos.js" defer></script>
+  </body>
+</html>

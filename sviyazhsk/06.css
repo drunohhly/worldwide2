@@ -1,0 +1,339 @@
+#header {
+    width: 99%;
+    padding: 10px;
+    }
+
+body {
+    background-color: #c7cea4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style the topnav */
+ul.topnav {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  background-color: black;
+  padding: 0;
+}
+
+/* Style links in topnav */
+ul.topnav li a {
+  display: block;
+  color: #f1f1f1;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+ul.topnav li a:hover {
+  background-color: #dddddd;
+  color: black;
+}
+  li a.active {
+    background-color: lightblue;
+    color: black;
+  }
+
+  li a:hover:not(.active) {
+    background-color: #555;
+    color: white;
+  }
+
+/* Style the topnav */
+ul.topnavs {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  background-color: #8e8e6c;
+  padding: 0;
+  width: 100%;
+}
+
+/* Style links in topnav */
+ul.topnavs li a {
+  display: block;
+  color: #f1f1f1;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+ul.topnavs li a:hover {
+  background-color: #dddddd;
+  color: black;
+}
+
+/* Sidebar/left column */
+.side {
+  float: right;
+  flex: 25%;
+  background-color: #c8c2b7;
+  opacity: 0.4;
+  padding: 20px;
+}
+
+/* Main column */
+.main {
+  flex: 60%;
+  background-color: #c7cea4;
+  padding-left: 20px;
+}
+
+/* Column container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;  
+  gap: 20px;
+  padding: 20px;
+  float: none;               
+}
+
+li {
+    padding: 20px
+}
+
+.pad_left {
+    margin-left: 20px;
+}
+
+/* unvisited link */
+a:link {
+  color: white;
+}
+
+/* visited link */
+a:visited {
+  color: white;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  background-color: #8e8e6c;
+  height: 650px;
+}
+
+#forms {
+    width: 45%;
+    float: left;
+    text-align: left;
+}
+
+ * {
+    box-sizing: border-box;
+  }
+
+  input[type=text], select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+  }
+
+  label {
+    padding: 12px 12px 12px 0;
+    display: inline-block;
+  }
+
+    input[type=reset] {
+    background-color: #6a6a53;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    float: right;
+  }
+
+  input[type=submit] {
+    background-color: #6a6a53;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    float: right;
+    margin-right: 10px;
+  }
+
+  input[type=submit]:hover {
+    background-color: #2d4530;
+  }
+
+  input[type=reset]:hover {
+    background-color: #2d4530;
+  }
+
+  .contain {
+    float: left;
+    border-radius: 5px;
+    background-color: #ede7eb;
+    padding: 20px;
+    margin-left: 20px
+
+  }
+
+  .contains {
+    border-radius: 5px;
+    background-color: #ede7eb;
+    padding: 20px;
+    height: 600px;
+    width: 45%;
+    float: right;
+  }
+
+  .col-25 {
+    float: left;
+    width: 25%;
+    margin-top: 6px;
+  }
+
+  .col-75 {
+    float: left;
+    width: 75%;
+    margin-top: 6px;
+  }
+
+  /* Очистить поплавки после колонн */
+  .row:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  /* Отзывчивый макет - когда экран меньше, чем 600 пикселей в ширину, сделать два столбца стека друг на друга, а не рядом друг с другом */
+  @media screen and (max-width: 600px) {
+    .col-25, .col-75, input[type=submit] {
+        width: 100%;
+        margin-top: 0;
+    }
+  }
+
+
+ul.gallery > li img {
+  width: 100%;
+  max-width: 180px;
+  height: 200px;
+  align-self: center;
+  margin-bottom: 8px;
+  display: block;
+}
+
+ul.gallery > li h6 {
+  margin: 0 0 6px;
+  font-size: 1em;
+}
+
+ul.gallery > li p {
+  margin: 0 0 6px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+ul.gallery > li input[type="number"] {
+  width: 60px;
+  padding: 4px 6px;
+}
+
+.photos form input[type="submit"] {
+  float: none;
+  margin-top: 10px;
+  margin-right: 0;
+}
+
+/* ================= РАСКЛАДКА ================= */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;  
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Левая колонка (видео + фото) */
+.main {
+  flex: 1 1 65%;      
+  min-width: 0;       /* ОЧЕНЬ ВАЖНО: убирает горизонтальный скролл и вылезание */
+  padding-left: 20px;
+}
+
+/* Правая колонка (Visited places) */
+.side {
+  flex: 1 1 30%;
+  float: none;    
+  opacity: 0ю4;        
+  background-color: #c8c2b7;
+  padding: 20px;
+  box-sizing: border-box; 
+  height: auto;
+}
+
+/* ================= ГАЛЕРЕЯ КАРТОЧЕК ================= */
+.photos {
+  margin-top: 20px;
+  width: 98%;
+}
+
+ul.gallery {
+  display: flex;
+  flex-wrap: wrap;     /* Карточки переносятся на новую строку */
+  gap: 16px;
+  list-style: none;
+  padding: 16px;
+  margin: 0 0 16px;
+  background: #e6e8d8; /* Чуть темнее фона, чтобы выделить блок */
+  border-radius: 6px;
+}
+
+/* Сама карточка */
+ul.gallery > li {
+  width: calc(33.333% - 16px);
+  width: 200px; 
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* Картинка в карточке */
+ul.gallery > li img {
+  width: 100%;
+  height: 150px;       /* Фиксируем высоту, чтобы карточки были ровными */
+  object-fit: cover;   /* Картинка не искажается, а обрезается */
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+/* Тексты и кнопки внутри карточки */
+ul.gallery > li h6 {
+  margin: 0 0 6px;
+  font-size: 1em;
+}
+
+ul.gallery > li p {
+  margin: 0 0 6px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+ul.gallery > li input[type="number"] {
+  width: 60px;
+  padding: 4px 6px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+/* Кнопка "Оценить" - перебиваем общий float: right */
+.photos form input[type="submit"] {
+  float: none;
+  margin-top: 10px;
+  display: inline-block;
+}
